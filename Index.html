@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIUB Club Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="registration-box">
+        <h2>University Club Registration</h2>
+        
+        <!-- Error or Success Message will show here -->
+        <p id="msg-box"></p> 
+
+        <form id="clubForm">
+            
+            <label for="fName">First Name:</label>
+            <input type="text" id="fName" placeholder="Enter First Name">
+
+            <label for="lName">Last Name:</label>
+            <input type="text" id="lName" placeholder="Enter Last Name">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" placeholder="example@student.aiub.edu">
+
+            <label for="password">Password (Min 6 chars):</label>
+            <input type="password" id="password" placeholder="Enter Password">
+
+            <label>Gender:</label>
+            <div class="radio-group">
+                <input type="radio" name="gender" value="Male" id="male"> <label for="male">Male</label>
+                <input type="radio" name="gender" value="Female" id="female"> <label for="female">Female</label>
+            </div>
+
+            <label>Interested Clubs:</label>
+            <div class="checkbox-group">
+                <input type="checkbox" name="club" value="ACC" id="acc"> <label for="acc">Computer Club</label><br>
+                <input type="checkbox" name="club" value="AAC" id="aac"> <label for="aac">Arts Club</label><br>
+                <input type="checkbox" name="club" value="APC" id="apc"> <label for="apc">Photography Club</label>
+            </div>
+
+            <label for="category">Club Category:</label>
+            <select id="category">
+                <option value="default">-- Select a Category --</option>
+                <option value="academic">Academic</option>
+                <option value="cultural">Cultural</option>
+                <option value="sports">Sports</option>
+            </select>
+
+            <label for="reason">Why do you want to join?</label>
+            <textarea id="reason" rows="4" placeholder="Minimum 20 characters..."></textarea>
+
+            <button type="submit" id="submitBtn">Register</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
